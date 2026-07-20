@@ -159,3 +159,12 @@ img {
   .sm {display: inline;}
   .lg {display: none;}
 }
+
+.container-nav a.menu[href="index.html"] {
+  background-color: #000000;
+  color:#ffffff;
+  /* border-top-left-radius: 35%; */
+  padding-left: 4px;
+  padding-right: 4px;
+  font-weight: 600;
+}

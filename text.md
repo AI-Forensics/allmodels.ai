@@ -1,0 +1,19 @@
+**All Models are wrong, but some are useful.** This famous dictum encapsulates the limits of statistics and applies to modelling as such. As machine learning models act ever more within the world, their critique becomes ever more imperative.
+
+**All Models are political.** The statistical models of machine learning have become a new, ubiquitous Kulturtechnik increasingly mediating perception of and action on the world. They automate labour and amplify traditional forms of power—such as gender, race, and class discrimination—while at the same time modulating new forms of differentiation into existence.
+
+**All Models are generative.** AI is not bringing a new dark age but an age of shallow rationality, one in which the episteme of causation and explanation is replaced by one of automated correlations. When tasked with predicting crime, credit score, or abnormal behaviours, the ostensible predictions are realized with dramatic implications. Likewise, from the gravitas of cancer identification to the banality of chat completion, machine learning algorithms project their own forms of statistical hallucination, conflating knowledge with fabrication.
+
+**All Models evolve and decay.** Online ‘model zoos’ show how machine learning continuously breeds new model variations, simultaneously pushing the state-of-the-art while furthering technical and political debt. Bugs, biases, and misrepresentations pass through datasets and models, coagulating to become structural.
+
+**All Models break.** While AI models are conceived to adapt, the economics of training and the contingencies of unforseen uses reveal their fragility in the face of anomalies, such as when AI models trained on social behaviours misfired during the COVID crisis as social norms changed. “Breaking the model” is the experimental method of critical AI studies.
+
+**All Models are human.** AI models rely on a massive amount of hidden human labour to be free of failures. Whether social media platforms' outsourcing of content filtering, self-driving cars' reliance on emergency remote control, or large language models' training by human feedback, the 'black box' of AI names more than a technical issue; it refers also to a vast army of ghost workers protecting corporate reputation and credibility.
+
+**All Models require interpretation.** The interpretability of AI "black boxes" is more than a technical challenge; critical AI studies figures it as a humanist and political endeavor. Interpretability is a critical—rather than a purely technical—task: it implies the disentanglement of artificial neurons as much as that of historical practices of technological invention, social control, and labor automation.
+
+---
+
+**allmodels is a research environment** to question knowledge models in the broader sense. Statistical models did not emerge with machine learning and have long influenced culture and politics. For instance,  mathematical models mediate the science and perception of climate change; these are tested and debated within and beyond the scientific community. Machine learning models, on the contrary, tend to opacity and inaccessibility; while mechanistic intepretability affords a technical lens to these 'black boxes', such models of behaviour and culture also require interpretation from the social and human sciences.  
+
+**allmodels is an international mailing list** of critical AI studies to share independent research from disciplines such as computer science, media studies, history of science and technology, political economy, philosophy, and digital humanities. It initiates a process of community building expanding previous decades of network cultures and critical theory and bringing together scholars, artists, coders and activists to disseminate and discuss the newest developments in AI.
